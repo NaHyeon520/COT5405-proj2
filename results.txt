@@ -1,0 +1,1309 @@
+=== Experiment: N=10, edge_prob=0.500000 ===
+Generated DAG with N=10, E=18
+Generated 3 transcript(s)
+Generated 200 reads (observations)
+Edge capacities (id: u->v : cap):
+  1: 0->5 : 46
+  2: 0->9 : 74
+  13: 5->6 : 32
+  16: 5->9 : 49
+  17: 6->9 : 41
+Computing max-flow from 0 to 9 ...
+Max-flow = 120 (computed in 0.000011s)
+Edge flows after max-flow (edge_id : flow):
+  1 : 46
+  2 : 74
+  16 : 46
+Decomposed into 2 path-flow(s):
+ Path 0 amount=74 edges: 2
+ Path 1 amount=46 edges: 1 16
+Transcript assignments (x_p):
+  transcript 0 (edges: 2) : x_p=74
+  transcript 1 (edges: 1 16) : x_p=46
+  transcript 2 (edges: 1 13 17) : x_p=0
+Sum assigned to known transcripts = 120
+Total max-flow = 120
+Consistency: assigned <= maxflow OK
+Experiment total time: 0.018792s
+
+=== Experiment: N=10, edge_prob=0.700000 ===
+Generated DAG with N=10, E=36
+Generated 6 transcript(s)
+Generated 200 reads (observations)
+Edge capacities (id: u->v : cap):
+  0: 0->1 : 20
+  2: 0->3 : 19
+  3: 0->5 : 19
+  4: 0->7 : 14
+  6: 0->9 : 32
+  7: 1->2 : 11
+  13: 1->9 : 26
+  18: 2->7 : 20
+  23: 3->9 : 23
+  28: 5->6 : 24
+  33: 6->9 : 22
+  35: 7->9 : 43
+Computing max-flow from 0 to 9 ...
+Max-flow = 104 (computed in 0.000016s)
+Edge flows after max-flow (edge_id : flow):
+  0 : 20
+  2 : 19
+  3 : 19
+  4 : 14
+  6 : 32
+  13 : 20
+  23 : 19
+  28 : 19
+  33 : 19
+  35 : 14
+Decomposed into 5 path-flow(s):
+ Path 0 amount=32 edges: 6
+ Path 1 amount=14 edges: 4 35
+ Path 2 amount=19 edges: 3 28 33
+ Path 3 amount=19 edges: 2 23
+ Path 4 amount=20 edges: 0 13
+Transcript assignments (x_p):
+  transcript 0 (edges: 2 23) : x_p=19
+  transcript 1 (edges: 4 35) : x_p=14
+  transcript 2 (edges: 3 28 33) : x_p=19
+  transcript 3 (edges: 0 7 18 35) : x_p=0
+  transcript 4 (edges: 6) : x_p=32
+  transcript 5 (edges: 0 13) : x_p=20
+Sum assigned to known transcripts = 104
+Total max-flow = 104
+Consistency: assigned <= maxflow OK
+Experiment total time: 0.001958s
+
+=== Experiment: N=10, edge_prob=0.900000 ===
+Generated DAG with N=10, E=39
+Generated 6 transcript(s)
+Generated 200 reads (observations)
+Edge capacities (id: u->v : cap):
+  1: 0->3 : 7
+  2: 0->4 : 14
+  3: 0->5 : 9
+  4: 0->6 : 19
+  5: 0->7 : 11
+  25: 3->8 : 15
+  28: 4->7 : 13
+  32: 5->7 : 9
+  34: 6->7 : 32
+  36: 7->8 : 70
+  37: 7->9 : 26
+  38: 8->9 : 91
+Computing max-flow from 0 to 9 ...
+Max-flow = 59 (computed in 0.000024s)
+Edge flows after max-flow (edge_id : flow):
+  1 : 7
+  2 : 13
+  3 : 9
+  4 : 19
+  5 : 11
+  25 : 7
+  28 : 13
+  32 : 9
+  34 : 19
+  36 : 26
+  37 : 26
+  38 : 33
+Decomposed into 6 path-flow(s):
+ Path 0 amount=11 edges: 5 37
+ Path 1 amount=15 edges: 4 34 37
+ Path 2 amount=4 edges: 4 34 36 38
+ Path 3 amount=9 edges: 3 32 36 38
+ Path 4 amount=13 edges: 2 28 36 38
+ Path 5 amount=7 edges: 1 25 38
+Transcript assignments (x_p):
+  transcript 0 (edges: 1 25 38) : x_p=7
+  transcript 1 (edges: 4 34 36 38) : x_p=4
+  transcript 2 (edges: 3 32 36 38) : x_p=9
+  transcript 3 (edges: 5 36 38) : x_p=0
+  transcript 4 (edges: 2 28 36 38) : x_p=13
+  transcript 5 (edges: 4 34 37) : x_p=15
+Note: 1 decomposed path(s) did not match any candidate transcript exactly.
+Sum assigned to known transcripts = 48
+Total max-flow = 59
+Consistency: assigned <= maxflow OK
+Experiment total time: 0.001957s
+
+=== Experiment: N=20, edge_prob=0.500000 ===
+Generated DAG with N=20, E=91
+Generated 6 transcript(s)
+Generated 200 reads (observations)
+Edge capacities (id: u->v : cap):
+  0: 0->4 : 10
+  2: 0->6 : 27
+  3: 0->7 : 15
+  5: 0->11 : 11
+  9: 0->19 : 38
+  31: 4->14 : 20
+  44: 6->14 : 18
+  48: 6->19 : 25
+  55: 7->19 : 20
+  77: 11->15 : 18
+  86: 14->19 : 41
+  89: 15->19 : 21
+Computing max-flow from 0 to 19 ...
+Max-flow = 101 (computed in 0.000015s)
+Edge flows after max-flow (edge_id : flow):
+  0 : 10
+  2 : 27
+  3 : 15
+  5 : 11
+  9 : 38
+  31 : 10
+  44 : 2
+  48 : 25
+  55 : 15
+  77 : 11
+  86 : 12
+  89 : 11
+Decomposed into 6 path-flow(s):
+ Path 0 amount=38 edges: 9
+ Path 1 amount=11 edges: 5 77 89
+ Path 2 amount=15 edges: 3 55
+ Path 3 amount=25 edges: 2 48
+ Path 4 amount=2 edges: 2 44 86
+ Path 5 amount=10 edges: 0 31 86
+Transcript assignments (x_p):
+  transcript 0 (edges: 3 55) : x_p=15
+  transcript 1 (edges: 2 48) : x_p=25
+  transcript 2 (edges: 0 31 86) : x_p=10
+  transcript 3 (edges: 9) : x_p=38
+  transcript 4 (edges: 2 44 86) : x_p=2
+  transcript 5 (edges: 5 77 89) : x_p=11
+Sum assigned to known transcripts = 101
+Total max-flow = 101
+Consistency: assigned <= maxflow OK
+Experiment total time: 0.003332s
+
+=== Experiment: N=20, edge_prob=0.700000 ===
+Generated DAG with N=20, E=130
+Generated 6 transcript(s)
+Generated 200 reads (observations)
+Edge capacities (id: u->v : cap):
+  0: 0->1 : 3
+  5: 0->11 : 9
+  6: 0->12 : 18
+  8: 0->15 : 14
+  9: 0->16 : 7
+  11: 0->18 : 20
+  16: 1->7 : 7
+  80: 7->17 : 8
+  108: 11->15 : 18
+  115: 12->19 : 21
+  124: 15->18 : 25
+  125: 15->19 : 26
+  126: 16->17 : 12
+  127: 17->18 : 30
+  129: 18->19 : 79
+Computing max-flow from 0 to 19 ...
+Max-flow = 71 (computed in 0.000026s)
+Edge flows after max-flow (edge_id : flow):
+  0 : 3
+  5 : 9
+  6 : 18
+  8 : 14
+  9 : 7
+  11 : 20
+  16 : 3
+  80 : 3
+  108 : 9
+  115 : 18
+  125 : 23
+  126 : 7
+  127 : 10
+  129 : 30
+Decomposed into 6 path-flow(s):
+ Path 0 amount=20 edges: 11 129
+ Path 1 amount=7 edges: 9 126 127 129
+ Path 2 amount=14 edges: 8 125
+ Path 3 amount=18 edges: 6 115
+ Path 4 amount=9 edges: 5 108 125
+ Path 5 amount=3 edges: 0 16 80 127 129
+Transcript assignments (x_p):
+  transcript 0 (edges: 9 126 127 129) : x_p=7
+  transcript 1 (edges: 11 129) : x_p=20
+  transcript 2 (edges: 0 16 80 127 129) : x_p=3
+  transcript 3 (edges: 6 115) : x_p=18
+  transcript 4 (edges: 5 108 124 129) : x_p=0
+  transcript 5 (edges: 8 125) : x_p=14
+Note: 1 decomposed path(s) did not match any candidate transcript exactly.
+Sum assigned to known transcripts = 62
+Total max-flow = 71
+Consistency: assigned <= maxflow OK
+Experiment total time: 0.002700s
+
+=== Experiment: N=20, edge_prob=0.900000 ===
+Generated DAG with N=20, E=168
+Generated 6 transcript(s)
+Generated 200 reads (observations)
+Edge capacities (id: u->v : cap):
+  0: 0->1 : 23
+  2: 0->3 : 9
+  3: 0->4 : 4
+  5: 0->7 : 4
+  7: 0->9 : 11
+  18: 1->5 : 16
+  21: 1->8 : 26
+  47: 3->4 : 18
+  69: 4->16 : 24
+  70: 4->17 : 9
+  74: 5->7 : 19
+  99: 7->9 : 7
+  109: 7->19 : 12
+  116: 8->17 : 22
+  118: 9->11 : 11
+  126: 9->19 : 25
+  140: 11->16 : 15
+  162: 16->17 : 18
+  164: 16->19 : 25
+  165: 17->18 : 29
+  166: 17->19 : 15
+  167: 18->19 : 22
+Computing max-flow from 0 to 19 ...
+Max-flow = 51 (computed in 0.000022s)
+Edge flows after max-flow (edge_id : flow):
+  0 : 23
+  2 : 9
+  3 : 4
+  5 : 4
+  7 : 11
+  18 : 8
+  21 : 15
+  47 : 9
+  69 : 13
+  74 : 8
+  109 : 12
+  116 : 15
+  126 : 11
+  164 : 13
+  166 : 15
+Decomposed into 6 path-flow(s):
+ Path 0 amount=11 edges: 7 126
+ Path 1 amount=4 edges: 5 109
+ Path 2 amount=4 edges: 3 69 164
+ Path 3 amount=9 edges: 2 47 69 164
+ Path 4 amount=15 edges: 0 21 116 166
+ Path 5 amount=8 edges: 0 18 74 109
+Transcript assignments (x_p):
+  transcript 0 (edges: 7 126) : x_p=11
+  transcript 1 (edges: 0 21 116 166) : x_p=15
+  transcript 2 (edges: 2 47 69 164) : x_p=9
+  transcript 3 (edges: 0 18 74 109) : x_p=8
+  transcript 4 (edges: 5 99 118 140 162 165 167) : x_p=0
+  transcript 5 (edges: 3 70 165 167) : x_p=0
+Note: 2 decomposed path(s) did not match any candidate transcript exactly.
+Sum assigned to known transcripts = 43
+Total max-flow = 51
+Consistency: assigned <= maxflow OK
+Experiment total time: 0.004000s
+
+=== Experiment: N=30, edge_prob=0.500000 ===
+Generated DAG with N=30, E=233
+Generated 6 transcript(s)
+Generated 300 reads (observations)
+Edge capacities (id: u->v : cap):
+  4: 0->5 : 11
+  6: 0->8 : 14
+  11: 0->14 : 31
+  12: 0->16 : 15
+  18: 0->24 : 8
+  80: 5->25 : 20
+  108: 8->13 : 17
+  169: 13->29 : 24
+  171: 14->25 : 21
+  172: 14->26 : 28
+  183: 16->18 : 31
+  198: 18->20 : 31
+  212: 20->29 : 24
+  225: 24->26 : 23
+  229: 25->28 : 27
+  230: 25->29 : 31
+  231: 26->28 : 57
+  232: 28->29 : 80
+Computing max-flow from 0 to 29 ...
+Max-flow = 79 (computed in 0.000015s)
+Edge flows after max-flow (edge_id : flow):
+  4 : 11
+  6 : 14
+  11 : 31
+  12 : 15
+  18 : 8
+  80 : 11
+  108 : 14
+  169 : 14
+  171 : 21
+  172 : 10
+  183 : 15
+  198 : 15
+  212 : 15
+  225 : 8
+  229 : 1
+  230 : 31
+  231 : 18
+  232 : 19
+Decomposed into 7 path-flow(s):
+ Path 0 amount=8 edges: 18 225 231 232
+ Path 1 amount=15 edges: 12 183 198 212
+ Path 2 amount=10 edges: 11 172 231 232
+ Path 3 amount=21 edges: 11 171 230
+ Path 4 amount=14 edges: 6 108 169
+ Path 5 amount=10 edges: 4 80 230
+ Path 6 amount=1 edges: 4 80 229 232
+Transcript assignments (x_p):
+  transcript 0 (edges: 11 172 231 232) : x_p=10
+  transcript 1 (edges: 4 80 229 232) : x_p=1
+  transcript 2 (edges: 18 225 231 232) : x_p=8
+  transcript 3 (edges: 12 183 198 212) : x_p=15
+  transcript 4 (edges: 6 108 169) : x_p=14
+  transcript 5 (edges: 11 171 230) : x_p=21
+Note: 1 decomposed path(s) did not match any candidate transcript exactly.
+Sum assigned to known transcripts = 69
+Total max-flow = 79
+Consistency: assigned <= maxflow OK
+Experiment total time: 0.005620s
+
+=== Experiment: N=30, edge_prob=0.700000 ===
+Generated DAG with N=30, E=300
+Generated 6 transcript(s)
+Generated 300 reads (observations)
+Edge capacities (id: u->v : cap):
+  0: 0->2 : 6
+  1: 0->4 : 31
+  5: 0->9 : 6
+  9: 0->14 : 12
+  18: 0->28 : 19
+  45: 2->12 : 13
+  79: 4->14 : 15
+  89: 4->29 : 47
+  154: 9->16 : 11
+  193: 12->18 : 11
+  212: 14->18 : 17
+  219: 14->26 : 22
+  237: 16->21 : 19
+  251: 18->20 : 37
+  271: 20->26 : 19
+  273: 20->28 : 28
+  278: 21->26 : 20
+  295: 26->27 : 22
+  296: 26->28 : 40
+  298: 27->28 : 17
+  299: 28->29 : 123
+Computing max-flow from 0 to 29 ...
+Max-flow = 74 (computed in 0.000074s)
+Edge flows after max-flow (edge_id : flow):
+  0 : 6
+  1 : 31
+  5 : 6
+  9 : 12
+  18 : 19
+  45 : 6
+  89 : 31
+  154 : 6
+  193 : 6
+  219 : 12
+  237 : 6
+  251 : 6
+  273 : 6
+  278 : 6
+  296 : 18
+  299 : 43
+Decomposed into 5 path-flow(s):
+ Path 0 amount=19 edges: 18 299
+ Path 1 amount=12 edges: 9 219 296 299
+ Path 2 amount=6 edges: 5 154 237 278 296 299
+ Path 3 amount=31 edges: 1 89
+ Path 4 amount=6 edges: 0 45 193 251 273 299
+Transcript assignments (x_p):
+  transcript 0 (edges: 9 212 251 273 299) : x_p=0
+  transcript 1 (edges: 18 299) : x_p=19
+  transcript 2 (edges: 5 154 237 278 296 299) : x_p=6
+  transcript 3 (edges: 0 45 193 251 271 296 299) : x_p=0
+  transcript 4 (edges: 1 89) : x_p=31
+  transcript 5 (edges: 1 79 219 295 298 299) : x_p=0
+Note: 2 decomposed path(s) did not match any candidate transcript exactly.
+Sum assigned to known transcripts = 56
+Total max-flow = 74
+Consistency: assigned <= maxflow OK
+Experiment total time: 0.007916s
+
+=== Experiment: N=30, edge_prob=0.900000 ===
+Generated DAG with N=30, E=386
+Generated 6 transcript(s)
+Generated 300 reads (observations)
+Edge capacities (id: u->v : cap):
+  0: 0->3 : 23
+  1: 0->4 : 16
+  7: 0->12 : 7
+  9: 0->14 : 11
+  11: 0->17 : 12
+  17: 0->23 : 11
+  86: 3->15 : 28
+  108: 4->15 : 16
+  254: 12->15 : 13
+  293: 14->25 : 18
+  301: 15->23 : 44
+  305: 15->29 : 35
+  322: 17->22 : 25
+  366: 22->27 : 30
+  371: 23->26 : 44
+  373: 23->29 : 24
+  379: 25->27 : 30
+  382: 26->27 : 52
+  385: 27->29 : 111
+Computing max-flow from 0 to 29 ...
+Max-flow = 80 (computed in 0.000027s)
+Edge flows after max-flow (edge_id : flow):
+  0 : 23
+  1 : 16
+  7 : 7
+  9 : 11
+  11 : 12
+  17 : 11
+  86 : 23
+  108 : 16
+  254 : 7
+  293 : 11
+  301 : 11
+  305 : 35
+  322 : 12
+  366 : 12
+  373 : 22
+  379 : 11
+  385 : 23
+Decomposed into 7 path-flow(s):
+ Path 0 amount=11 edges: 17 373
+ Path 1 amount=12 edges: 11 322 366 385
+ Path 2 amount=11 edges: 9 293 379 385
+ Path 3 amount=7 edges: 7 254 305
+ Path 4 amount=16 edges: 1 108 305
+ Path 5 amount=12 edges: 0 86 305
+ Path 6 amount=11 edges: 0 86 301 373
+Transcript assignments (x_p):
+  transcript 0 (edges: 0 86 305) : x_p=12
+  transcript 1 (edges: 7 254 301 371 382 385) : x_p=0
+  transcript 2 (edges: 17 371 382 385) : x_p=0
+  transcript 3 (edges: 9 293 379 385) : x_p=11
+  transcript 4 (edges: 11 322 366 385) : x_p=12
+  transcript 5 (edges: 1 108 301 373) : x_p=0
+Note: 4 decomposed path(s) did not match any candidate transcript exactly.
+Sum assigned to known transcripts = 35
+Total max-flow = 80
+Consistency: assigned <= maxflow OK
+Experiment total time: 0.009085s
+
+=== Experiment: N=40, edge_prob=0.500000 ===
+Generated DAG with N=40, E=404
+Generated 6 transcript(s)
+Generated 400 reads (observations)
+Edge capacities (id: u->v : cap):
+  1: 0->6 : 18
+  3: 0->9 : 18
+  8: 0->16 : 35
+  13: 0->30 : 34
+  15: 0->34 : 27
+  18: 0->39 : 57
+  124: 6->35 : 29
+  165: 9->10 : 30
+  182: 10->13 : 33
+  220: 13->22 : 32
+  269: 16->39 : 49
+  327: 22->39 : 32
+  379: 30->39 : 43
+  396: 34->36 : 40
+  398: 35->36 : 36
+  403: 36->39 : 76
+Computing max-flow from 0 to 39 ...
+Max-flow = 189 (computed in 0.000029s)
+Edge flows after max-flow (edge_id : flow):
+  1 : 18
+  3 : 18
+  8 : 35
+  13 : 34
+  15 : 27
+  18 : 57
+  124 : 18
+  165 : 18
+  182 : 18
+  220 : 18
+  269 : 35
+  327 : 18
+  379 : 34
+  396 : 27
+  398 : 18
+  403 : 45
+Decomposed into 6 path-flow(s):
+ Path 0 amount=57 edges: 18
+ Path 1 amount=27 edges: 15 396 403
+ Path 2 amount=34 edges: 13 379
+ Path 3 amount=35 edges: 8 269
+ Path 4 amount=18 edges: 3 165 182 220 327
+ Path 5 amount=18 edges: 1 124 398 403
+Transcript assignments (x_p):
+  transcript 0 (edges: 18) : x_p=57
+  transcript 1 (edges: 15 396 403) : x_p=27
+  transcript 2 (edges: 1 124 398 403) : x_p=18
+  transcript 3 (edges: 13 379) : x_p=34
+  transcript 4 (edges: 8 269) : x_p=35
+  transcript 5 (edges: 3 165 182 220 327) : x_p=18
+Sum assigned to known transcripts = 189
+Total max-flow = 189
+Consistency: assigned <= maxflow OK
+Experiment total time: 0.016309s
+
+=== Experiment: N=40, edge_prob=0.700000 ===
+Generated DAG with N=40, E=533
+Generated 6 transcript(s)
+Generated 400 reads (observations)
+Edge capacities (id: u->v : cap):
+  15: 0->19 : 9
+  19: 0->26 : 32
+  23: 0->32 : 22
+  26: 0->35 : 24
+  27: 0->36 : 13
+  402: 19->29 : 20
+  473: 26->27 : 29
+  478: 26->36 : 34
+  485: 27->35 : 36
+  498: 29->32 : 33
+  518: 32->37 : 64
+  526: 35->36 : 82
+  528: 36->37 : 32
+  530: 36->39 : 121
+  532: 37->39 : 114
+Computing max-flow from 0 to 39 ...
+Max-flow = 100 (computed in 0.000046s)
+Edge flows after max-flow (edge_id : flow):
+  15 : 9
+  19 : 32
+  23 : 22
+  26 : 24
+  27 : 13
+  402 : 9
+  478 : 32
+  498 : 9
+  518 : 31
+  526 : 24
+  530 : 69
+  532 : 31
+Decomposed into 5 path-flow(s):
+ Path 0 amount=13 edges: 27 530
+ Path 1 amount=24 edges: 26 526 530
+ Path 2 amount=22 edges: 23 518 532
+ Path 3 amount=32 edges: 19 478 530
+ Path 4 amount=9 edges: 15 402 498 518 532
+Transcript assignments (x_p):
+  transcript 0 (edges: 19 478 530) : x_p=32
+  transcript 1 (edges: 27 528 532) : x_p=0
+  transcript 2 (edges: 19 473 485 526 530) : x_p=0
+  transcript 3 (edges: 23 518 532) : x_p=22
+  transcript 4 (edges: 26 526 530) : x_p=24
+  transcript 5 (edges: 15 402 498 518 532) : x_p=9
+Note: 1 decomposed path(s) did not match any candidate transcript exactly.
+Sum assigned to known transcripts = 87
+Total max-flow = 100
+Consistency: assigned <= maxflow OK
+Experiment total time: 0.016337s
+
+=== Experiment: N=40, edge_prob=0.900000 ===
+Generated DAG with N=40, E=688
+Generated 6 transcript(s)
+Generated 400 reads (observations)
+Edge capacities (id: u->v : cap):
+  0: 0->2 : 18
+  3: 0->5 : 7
+  5: 0->7 : 25
+  11: 0->13 : 10
+  22: 0->25 : 27
+  74: 2->16 : 15
+  77: 2->19 : 24
+  165: 5->15 : 17
+  220: 7->12 : 32
+  377: 12->39 : 40
+  387: 13->26 : 16
+  431: 15->27 : 26
+  452: 16->28 : 16
+  515: 19->37 : 40
+  604: 25->39 : 40
+  608: 26->30 : 27
+  623: 27->34 : 29
+  633: 28->33 : 18
+  651: 30->34 : 31
+  670: 33->34 : 22
+  676: 34->36 : 37
+  677: 34->37 : 62
+  684: 36->38 : 39
+  685: 37->38 : 60
+  686: 37->39 : 40
+  687: 38->39 : 87
+Computing max-flow from 0 to 39 ...
+Max-flow = 87 (computed in 0.000074s)
+Edge flows after max-flow (edge_id : flow):
+  0 : 18
+  3 : 7
+  5 : 25
+  11 : 10
+  22 : 27
+  77 : 18
+  165 : 7
+  220 : 25
+  377 : 25
+  387 : 10
+  431 : 7
+  515 : 18
+  604 : 27
+  608 : 10
+  623 : 7
+  651 : 10
+  677 : 17
+  686 : 35
+Decomposed into 5 path-flow(s):
+ Path 0 amount=27 edges: 22 604
+ Path 1 amount=10 edges: 11 387 608 651 677 686
+ Path 2 amount=25 edges: 5 220 377
+ Path 3 amount=7 edges: 3 165 431 623 677 686
+ Path 4 amount=18 edges: 0 77 515 686
+Transcript assignments (x_p):
+  transcript 0 (edges: 5 220 377) : x_p=25
+  transcript 1 (edges: 3 165 431 623 676 684 687) : x_p=0
+  transcript 2 (edges: 0 77 515 686) : x_p=18
+  transcript 3 (edges: 11 387 608 651 677 685 687) : x_p=0
+  transcript 4 (edges: 0 74 452 633 670 677 685 687) : x_p=0
+  transcript 5 (edges: 22 604) : x_p=27
+Note: 2 decomposed path(s) did not match any candidate transcript exactly.
+Sum assigned to known transcripts = 70
+Total max-flow = 87
+Consistency: assigned <= maxflow OK
+Experiment total time: 0.022851s
+
+=== Experiment: N=50, edge_prob=0.500000 ===
+Generated DAG with N=50, E=621
+Generated 6 transcript(s)
+Generated 500 reads (observations)
+Edge capacities (id: u->v : cap):
+  5: 0->11 : 18
+  13: 0->25 : 11
+  17: 0->34 : 17
+  23: 0->45 : 25
+  24: 0->46 : 33
+  26: 0->48 : 43
+  257: 11->36 : 38
+  464: 25->29 : 23
+  513: 29->41 : 26
+  567: 34->39 : 24
+  581: 36->44 : 42
+  601: 39->48 : 29
+  606: 41->44 : 25
+  614: 44->46 : 93
+  616: 45->47 : 50
+  618: 46->47 : 129
+  619: 47->49 : 187
+  620: 48->49 : 107
+Computing max-flow from 0 to 49 ...
+Max-flow = 147 (computed in 0.000061s)
+Edge flows after max-flow (edge_id : flow):
+  5 : 18
+  13 : 11
+  17 : 17
+  23 : 25
+  24 : 33
+  26 : 43
+  257 : 18
+  464 : 11
+  513 : 11
+  567 : 17
+  581 : 18
+  601 : 17
+  606 : 11
+  614 : 29
+  616 : 25
+  618 : 62
+  619 : 87
+  620 : 60
+Decomposed into 6 path-flow(s):
+ Path 0 amount=43 edges: 26 620
+ Path 1 amount=33 edges: 24 618 619
+ Path 2 amount=25 edges: 23 616 619
+ Path 3 amount=17 edges: 17 567 601 620
+ Path 4 amount=11 edges: 13 464 513 606 614 618 619
+ Path 5 amount=18 edges: 5 257 581 614 618 619
+Transcript assignments (x_p):
+  transcript 0 (edges: 5 257 581 614 618 619) : x_p=18
+  transcript 1 (edges: 17 567 601 620) : x_p=17
+  transcript 2 (edges: 23 616 619) : x_p=25
+  transcript 3 (edges: 24 618 619) : x_p=33
+  transcript 4 (edges: 13 464 513 606 614 618 619) : x_p=11
+  transcript 5 (edges: 26 620) : x_p=43
+Sum assigned to known transcripts = 147
+Total max-flow = 147
+Consistency: assigned <= maxflow OK
+Experiment total time: 0.030352s
+
+=== Experiment: N=50, edge_prob=0.700000 ===
+Generated DAG with N=50, E=864
+Generated 6 transcript(s)
+Generated 500 reads (observations)
+Edge capacities (id: u->v : cap):
+  1: 0->2 : 25
+  11: 0->16 : 10
+  24: 0->35 : 12
+  25: 0->38 : 17
+  27: 0->41 : 17
+  30: 0->46 : 37
+  81: 2->19 : 37
+  471: 16->34 : 21
+  547: 19->44 : 49
+  782: 34->35 : 24
+  794: 35->37 : 41
+  796: 35->41 : 27
+  818: 37->45 : 39
+  824: 38->41 : 25
+  842: 41->43 : 39
+  843: 41->45 : 71
+  852: 43->45 : 50
+  855: 44->48 : 46
+  857: 45->46 : 88
+  859: 45->49 : 84
+  861: 46->48 : 91
+  862: 46->49 : 62
+  863: 48->49 : 107
+Computing max-flow from 0 to 49 ...
+Max-flow = 118 (computed in 0.000067s)
+Edge flows after max-flow (edge_id : flow):
+  1 : 25
+  11 : 10
+  24 : 12
+  25 : 17
+  27 : 17
+  30 : 37
+  81 : 25
+  471 : 10
+  547 : 25
+  782 : 10
+  794 : 22
+  818 : 22
+  824 : 17
+  843 : 34
+  855 : 25
+  859 : 56
+  862 : 37
+  863 : 25
+Decomposed into 6 path-flow(s):
+ Path 0 amount=37 edges: 30 862
+ Path 1 amount=17 edges: 27 843 859
+ Path 2 amount=17 edges: 25 824 843 859
+ Path 3 amount=12 edges: 24 794 818 859
+ Path 4 amount=10 edges: 11 471 782 794 818 859
+ Path 5 amount=25 edges: 1 81 547 855 863
+Transcript assignments (x_p):
+  transcript 0 (edges: 25 824 843 859) : x_p=17
+  transcript 1 (edges: 1 81 547 855 863) : x_p=25
+  transcript 2 (edges: 11 471 782 794 818 857 861 863) : x_p=0
+  transcript 3 (edges: 30 862) : x_p=37
+  transcript 4 (edges: 24 796 842 852 859) : x_p=0
+  transcript 5 (edges: 27 843 857 861 863) : x_p=0
+Note: 3 decomposed path(s) did not match any candidate transcript exactly.
+Sum assigned to known transcripts = 79
+Total max-flow = 118
+Consistency: assigned <= maxflow OK
+Experiment total time: 0.035193s
+
+=== Experiment: N=50, edge_prob=0.900000 ===
+Generated DAG with N=50, E=1091
+Generated 6 transcript(s)
+Generated 500 reads (observations)
+Edge capacities (id: u->v : cap):
+  7: 0->11 : 19
+  10: 0->17 : 15
+  14: 0->22 : 16
+  15: 0->23 : 19
+  26: 0->34 : 8
+  33: 0->42 : 27
+  450: 11->36 : 29
+  637: 17->37 : 28
+  765: 22->40 : 25
+  782: 23->33 : 34
+  978: 33->44 : 46
+  985: 34->37 : 22
+  1009: 36->37 : 50
+  1024: 37->41 : 32
+  1029: 37->46 : 86
+  1055: 40->44 : 26
+  1061: 41->43 : 33
+  1070: 42->46 : 43
+  1073: 43->44 : 35
+  1080: 44->46 : 73
+  1082: 44->48 : 25
+  1085: 46->47 : 73
+  1086: 46->48 : 104
+  1087: 46->49 : 35
+  1088: 47->48 : 39
+  1089: 47->49 : 17
+  1090: 48->49 : 151
+Computing max-flow from 0 to 49 ...
+Max-flow = 104 (computed in 0.000079s)
+Edge flows after max-flow (edge_id : flow):
+  7 : 19
+  10 : 15
+  14 : 16
+  15 : 19
+  26 : 8
+  33 : 27
+  450 : 19
+  637 : 15
+  765 : 16
+  782 : 19
+  978 : 19
+  985 : 8
+  1009 : 19
+  1029 : 42
+  1055 : 16
+  1070 : 27
+  1080 : 10
+  1082 : 25
+  1085 : 17
+  1086 : 27
+  1087 : 35
+  1089 : 17
+  1090 : 52
+Decomposed into 8 path-flow(s):
+ Path 0 amount=27 edges: 33 1070 1087
+ Path 1 amount=8 edges: 26 985 1029 1087
+ Path 2 amount=19 edges: 15 782 978 1082 1090
+ Path 3 amount=6 edges: 14 765 1055 1082 1090
+ Path 4 amount=10 edges: 14 765 1055 1080 1086 1090
+ Path 5 amount=15 edges: 10 637 1029 1086 1090
+ Path 6 amount=2 edges: 7 450 1009 1029 1086 1090
+ Path 7 amount=17 edges: 7 450 1009 1029 1085 1089
+Transcript assignments (x_p):
+  transcript 0 (edges: 33 1070 1086 1090) : x_p=0
+  transcript 1 (edges: 10 637 1024 1061 1073 1080 1085 1089) : x_p=0
+  transcript 2 (edges: 26 985 1029 1085 1088 1090) : x_p=0
+  transcript 3 (edges: 7 450 1009 1029 1086 1090) : x_p=2
+  transcript 4 (edges: 15 782 978 1080 1087) : x_p=0
+  transcript 5 (edges: 14 765 1055 1082 1090) : x_p=6
+Note: 6 decomposed path(s) did not match any candidate transcript exactly.
+Sum assigned to known transcripts = 8
+Total max-flow = 104
+Consistency: assigned <= maxflow OK
+Experiment total time: 0.027637s
+
+=== Experiment: N=60, edge_prob=0.500000 ===
+Generated DAG with N=60, E=908
+Generated 6 transcript(s)
+Generated 600 reads (observations)
+Edge capacities (id: u->v : cap):
+  0: 0->2 : 24
+  7: 0->14 : 20
+  9: 0->20 : 16
+  19: 0->40 : 19
+  20: 0->44 : 43
+  22: 0->50 : 33
+  85: 2->39 : 41
+  393: 14->30 : 33
+  515: 20->28 : 34
+  655: 28->44 : 47
+  690: 30->51 : 42
+  805: 39->46 : 56
+  822: 40->54 : 36
+  843: 44->47 : 52
+  846: 44->53 : 64
+  864: 46->59 : 56
+  872: 47->59 : 38
+  885: 50->53 : 51
+  890: 51->52 : 43
+  896: 52->59 : 45
+  899: 53->59 : 140
+  901: 54->57 : 43
+  907: 57->59 : 46
+Computing max-flow from 0 to 59 ...
+Max-flow = 155 (computed in 0.000102s)
+Edge flows after max-flow (edge_id : flow):
+  0 : 24
+  7 : 20
+  9 : 16
+  19 : 19
+  20 : 43
+  22 : 33
+  85 : 24
+  393 : 20
+  515 : 16
+  655 : 16
+  690 : 20
+  805 : 24
+  822 : 19
+  843 : 38
+  846 : 21
+  864 : 24
+  872 : 38
+  885 : 33
+  890 : 20
+  896 : 20
+  899 : 54
+  901 : 19
+  907 : 19
+Decomposed into 7 path-flow(s):
+ Path 0 amount=33 edges: 22 885 899
+ Path 1 amount=21 edges: 20 846 899
+ Path 2 amount=22 edges: 20 843 872
+ Path 3 amount=19 edges: 19 822 901 907
+ Path 4 amount=16 edges: 9 515 655 843 872
+ Path 5 amount=20 edges: 7 393 690 890 896
+ Path 6 amount=24 edges: 0 85 805 864
+Transcript assignments (x_p):
+  transcript 0 (edges: 22 885 899) : x_p=33
+  transcript 1 (edges: 20 846 899) : x_p=21
+  transcript 2 (edges: 7 393 690 890 896) : x_p=20
+  transcript 3 (edges: 9 515 655 843 872) : x_p=16
+  transcript 4 (edges: 0 85 805 864) : x_p=24
+  transcript 5 (edges: 19 822 901 907) : x_p=19
+Note: 1 decomposed path(s) did not match any candidate transcript exactly.
+Sum assigned to known transcripts = 133
+Total max-flow = 155
+Consistency: assigned <= maxflow OK
+Experiment total time: 0.092345s
+
+=== Experiment: N=60, edge_prob=0.700000 ===
+Generated DAG with N=60, E=1245
+Generated 6 transcript(s)
+Generated 600 reads (observations)
+Edge capacities (id: u->v : cap):
+  5: 0->6 : 34
+  10: 0->14 : 15
+  16: 0->23 : 17
+  30: 0->40 : 30
+  32: 0->44 : 62
+  254: 6->28 : 46
+  542: 14->53 : 31
+  777: 23->24 : 34
+  825: 24->52 : 46
+  910: 28->31 : 65
+  990: 31->59 : 67
+  1125: 40->53 : 45
+  1171: 44->55 : 49
+  1174: 44->58 : 63
+  1226: 52->57 : 48
+  1229: 53->54 : 42
+  1232: 53->59 : 65
+  1233: 54->55 : 49
+  1238: 55->56 : 105
+  1241: 56->57 : 46
+  1242: 56->59 : 43
+  1243: 57->59 : 90
+  1244: 58->59 : 51
+Computing max-flow from 0 to 59 ...
+Max-flow = 158 (computed in 0.000031s)
+Edge flows after max-flow (edge_id : flow):
+  5 : 34
+  10 : 15
+  16 : 17
+  30 : 30
+  32 : 62
+  254 : 34
+  542 : 15
+  777 : 17
+  825 : 17
+  910 : 34
+  990 : 34
+  1125 : 30
+  1171 : 11
+  1174 : 51
+  1226 : 17
+  1232 : 45
+  1238 : 11
+  1242 : 11
+  1243 : 17
+  1244 : 51
+Decomposed into 6 path-flow(s):
+ Path 0 amount=51 edges: 32 1174 1244
+ Path 1 amount=11 edges: 32 1171 1238 1242
+ Path 2 amount=30 edges: 30 1125 1232
+ Path 3 amount=17 edges: 16 777 825 1226 1243
+ Path 4 amount=15 edges: 10 542 1232
+ Path 5 amount=34 edges: 5 254 910 990
+Transcript assignments (x_p):
+  transcript 0 (edges: 32 1174 1244) : x_p=51
+  transcript 1 (edges: 16 777 825 1226 1243) : x_p=17
+  transcript 2 (edges: 5 254 910 990) : x_p=34
+  transcript 3 (edges: 32 1171 1238 1241 1243) : x_p=0
+  transcript 4 (edges: 10 542 1229 1233 1238 1242) : x_p=0
+  transcript 5 (edges: 30 1125 1232) : x_p=30
+Note: 2 decomposed path(s) did not match any candidate transcript exactly.
+Sum assigned to known transcripts = 132
+Total max-flow = 158
+Consistency: assigned <= maxflow OK
+Experiment total time: 0.063598s
+
+=== Experiment: N=60, edge_prob=0.900000 ===
+Generated DAG with N=60, E=1599
+Generated 6 transcript(s)
+Generated 600 reads (observations)
+Edge capacities (id: u->v : cap):
+  0: 0->1 : 20
+  11: 0->14 : 20
+  21: 0->25 : 29
+  23: 0->27 : 106
+  50: 0->59 : 109
+  77: 1->30 : 35
+  668: 14->23 : 35
+  1022: 23->51 : 50
+  1089: 25->53 : 38
+  1149: 27->55 : 59
+  1151: 27->59 : 76
+  1220: 30->48 : 40
+  1546: 48->58 : 43
+  1571: 51->58 : 48
+  1581: 53->55 : 52
+  1593: 55->59 : 116
+  1598: 58->59 : 94
+Computing max-flow from 0 to 59 ...
+Max-flow = 284 (computed in 0.000046s)
+Edge flows after max-flow (edge_id : flow):
+  0 : 20
+  11 : 20
+  21 : 29
+  23 : 106
+  50 : 109
+  77 : 20
+  668 : 20
+  1022 : 20
+  1089 : 29
+  1149 : 30
+  1151 : 76
+  1220 : 20
+  1546 : 20
+  1571 : 20
+  1581 : 29
+  1593 : 59
+  1598 : 40
+Decomposed into 6 path-flow(s):
+ Path 0 amount=109 edges: 50
+ Path 1 amount=76 edges: 23 1151
+ Path 2 amount=30 edges: 23 1149 1593
+ Path 3 amount=29 edges: 21 1089 1581 1593
+ Path 4 amount=20 edges: 11 668 1022 1571 1598
+ Path 5 amount=20 edges: 0 77 1220 1546 1598
+Transcript assignments (x_p):
+  transcript 0 (edges: 21 1089 1581 1593) : x_p=29
+  transcript 1 (edges: 11 668 1022 1571 1598) : x_p=20
+  transcript 2 (edges: 0 77 1220 1546 1598) : x_p=20
+  transcript 3 (edges: 23 1149 1593) : x_p=30
+  transcript 4 (edges: 50) : x_p=109
+  transcript 5 (edges: 23 1151) : x_p=76
+Sum assigned to known transcripts = 284
+Total max-flow = 284
+Consistency: assigned <= maxflow OK
+Experiment total time: 0.062674s
+
+=== Experiment: N=70, edge_prob=0.500000 ===
+Generated DAG with N=70, E=1190
+Generated 6 transcript(s)
+Generated 700 reads (observations)
+Edge capacities (id: u->v : cap):
+  1: 0->7 : 30
+  6: 0->16 : 27
+  8: 0->21 : 23
+  10: 0->25 : 19
+  22: 0->55 : 58
+  24: 0->62 : 40
+  233: 7->62 : 53
+  486: 16->54 : 37
+  596: 21->28 : 35
+  695: 25->37 : 24
+  762: 28->33 : 59
+  883: 33->55 : 64
+  952: 37->59 : 37
+  1139: 54->65 : 60
+  1144: 55->69 : 144
+  1164: 59->62 : 41
+  1174: 62->65 : 52
+  1175: 62->66 : 64
+  1176: 62->68 : 57
+  1183: 65->67 : 116
+  1186: 66->69 : 53
+  1187: 67->68 : 66
+  1188: 67->69 : 51
+  1189: 68->69 : 111
+Computing max-flow from 0 to 69 ...
+Max-flow = 197 (computed in 0.000611s)
+Edge flows after max-flow (edge_id : flow):
+  1 : 30
+  6 : 27
+  8 : 23
+  10 : 19
+  22 : 58
+  24 : 40
+  233 : 30
+  486 : 27
+  596 : 23
+  695 : 19
+  762 : 23
+  883 : 23
+  952 : 19
+  1139 : 27
+  1144 : 81
+  1164 : 19
+  1175 : 53
+  1176 : 36
+  1183 : 27
+  1186 : 53
+  1188 : 27
+  1189 : 36
+Decomposed into 7 path-flow(s):
+ Path 0 amount=36 edges: 24 1176 1189
+ Path 1 amount=4 edges: 24 1175 1186
+ Path 2 amount=58 edges: 22 1144
+ Path 3 amount=19 edges: 10 695 952 1164 1175 1186
+ Path 4 amount=23 edges: 8 596 762 883 1144
+ Path 5 amount=27 edges: 6 486 1139 1183 1188
+ Path 6 amount=30 edges: 1 233 1175 1186
+Transcript assignments (x_p):
+  transcript 0 (edges: 1 233 1175 1186) : x_p=30
+  transcript 1 (edges: 8 596 762 883 1144) : x_p=23
+  transcript 2 (edges: 24 1176 1189) : x_p=36
+  transcript 3 (edges: 10 695 952 1164 1174 1183 1187 1189) : x_p=0
+  transcript 4 (edges: 6 486 1139 1183 1188) : x_p=27
+  transcript 5 (edges: 22 1144) : x_p=58
+Note: 2 decomposed path(s) did not match any candidate transcript exactly.
+Sum assigned to known transcripts = 174
+Total max-flow = 197
+Consistency: assigned <= maxflow OK
+Experiment total time: 0.111569s
+
+=== Experiment: N=70, edge_prob=0.700000 ===
+Generated DAG with N=70, E=1677
+Generated 6 transcript(s)
+Generated 700 reads (observations)
+Edge capacities (id: u->v : cap):
+  5: 0->7 : 18
+  17: 0->32 : 27
+  22: 0->39 : 26
+  26: 0->43 : 20
+  35: 0->61 : 41
+  40: 0->69 : 123
+  321: 7->31 : 28
+  1172: 31->48 : 36
+  1209: 32->65 : 41
+  1384: 39->66 : 40
+  1441: 43->48 : 30
+  1528: 48->51 : 43
+  1537: 48->66 : 49
+  1565: 51->53 : 44
+  1589: 53->55 : 45
+  1619: 55->68 : 52
+  1656: 61->67 : 73
+  1671: 65->66 : 47
+  1672: 66->67 : 161
+  1674: 67->68 : 114
+  1675: 67->69 : 136
+  1676: 68->69 : 143
+Computing max-flow from 0 to 69 ...
+Max-flow = 255 (computed in 0.000070s)
+Edge flows after max-flow (edge_id : flow):
+  5 : 18
+  17 : 27
+  22 : 26
+  26 : 20
+  35 : 41
+  40 : 123
+  321 : 18
+  1172 : 18
+  1209 : 27
+  1384 : 26
+  1441 : 20
+  1537 : 38
+  1656 : 41
+  1671 : 27
+  1672 : 91
+  1675 : 132
+Decomposed into 6 path-flow(s):
+ Path 0 amount=123 edges: 40
+ Path 1 amount=41 edges: 35 1656 1675
+ Path 2 amount=20 edges: 26 1441 1537 1672 1675
+ Path 3 amount=26 edges: 22 1384 1672 1675
+ Path 4 amount=27 edges: 17 1209 1671 1672 1675
+ Path 5 amount=18 edges: 5 321 1172 1537 1672 1675
+Transcript assignments (x_p):
+  transcript 0 (edges: 26 1441 1528 1565 1589 1619 1676) : x_p=0
+  transcript 1 (edges: 35 1656 1675) : x_p=41
+  transcript 2 (edges: 17 1209 1671 1672 1675) : x_p=27
+  transcript 3 (edges: 22 1384 1672 1674 1676) : x_p=0
+  transcript 4 (edges: 5 321 1172 1537 1672 1674 1676) : x_p=0
+  transcript 5 (edges: 40) : x_p=123
+Note: 3 decomposed path(s) did not match any candidate transcript exactly.
+Sum assigned to known transcripts = 191
+Total max-flow = 255
+Consistency: assigned <= maxflow OK
+Experiment total time: 0.109728s
+
+=== Experiment: N=70, edge_prob=0.900000 ===
+Generated DAG with N=70, E=2171
+Generated 6 transcript(s)
+Generated 700 reads (observations)
+Edge capacities (id: u->v : cap):
+  30: 0->37 : 23
+  31: 0->38 : 21
+  44: 0->54 : 19
+  53: 0->64 : 39
+  54: 0->66 : 61
+  55: 0->67 : 61
+  1698: 37->40 : 39
+  1731: 38->44 : 39
+  1798: 40->59 : 40
+  1884: 44->51 : 60
+  2031: 51->63 : 81
+  2077: 54->64 : 37
+  2126: 59->60 : 40
+  2139: 60->65 : 48
+  2155: 63->68 : 70
+  2157: 64->65 : 45
+  2160: 64->68 : 63
+  2162: 65->66 : 51
+  2163: 65->67 : 54
+  2167: 66->69 : 117
+  2169: 67->69 : 131
+  2170: 68->69 : 128
+Computing max-flow from 0 to 69 ...
+Max-flow = 224 (computed in 0.000044s)
+Edge flows after max-flow (edge_id : flow):
+  30 : 23
+  31 : 21
+  44 : 19
+  53 : 39
+  54 : 61
+  55 : 61
+  1698 : 23
+  1731 : 21
+  1798 : 23
+  1884 : 21
+  2031 : 21
+  2077 : 19
+  2126 : 23
+  2139 : 23
+  2155 : 21
+  2160 : 58
+  2162 : 23
+  2167 : 84
+  2169 : 61
+  2170 : 79
+Decomposed into 6 path-flow(s):
+ Path 0 amount=61 edges: 55 2169
+ Path 1 amount=61 edges: 54 2167
+ Path 2 amount=39 edges: 53 2160 2170
+ Path 3 amount=19 edges: 44 2077 2160 2170
+ Path 4 amount=21 edges: 31 1731 1884 2031 2155 2170
+ Path 5 amount=23 edges: 30 1698 1798 2126 2139 2162 2167
+Transcript assignments (x_p):
+  transcript 0 (edges: 30 1698 1798 2126 2139 2162 2167) : x_p=23
+  transcript 1 (edges: 55 2169) : x_p=61
+  transcript 2 (edges: 31 1731 1884 2031 2155 2170) : x_p=21
+  transcript 3 (edges: 54 2167) : x_p=61
+  transcript 4 (edges: 44 2077 2157 2163 2169) : x_p=0
+  transcript 5 (edges: 53 2160 2170) : x_p=39
+Note: 1 decomposed path(s) did not match any candidate transcript exactly.
+Sum assigned to known transcripts = 205
+Total max-flow = 224
+Consistency: assigned <= maxflow OK
+Experiment total time: 0.067248s
+
